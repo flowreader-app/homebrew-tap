@@ -4,15 +4,15 @@
 # renders it with `scripts/render-package-manifest.mjs` from the release's
 # verified `artifact-manifest.json` and commits the result to the tap
 # flowreader-app/homebrew-tap as `Casks/flowreader.rb`
-# (`brew install --cask flowreader-app/tap/flowreader`). `1.3.0` and `a1996a3c4072e5f5f9ce3cbaad92a89853359f5b4d979e41a5c5385500440add` are substituted
+# (`brew install --cask flowreader-app/tap/flowreader`). `1.3.1` and `6f973e1312b89de8bab269c02d3d00dbdaee1b5d9e2ccb38bcfc355f36d27ac7` are substituted
 # from that manifest, which is the same record the delivery gate checks the DMG
 # bytes against — so the checksum a user's `brew install` verifies and the
 # checksum the release published cannot drift apart.
 #
 # The placeholders are plain Ruby strings, so `ruby -c` parses this file as-is.
 cask "flowreader" do
-  version "1.3.0"
-  sha256 "a1996a3c4072e5f5f9ce3cbaad92a89853359f5b4d979e41a5c5385500440add"
+  version "1.3.1"
+  sha256 "6f973e1312b89de8bab269c02d3d00dbdaee1b5d9e2ccb38bcfc355f36d27ac7"
 
   # One universal DMG, arm64 and x86_64 in the same bundle, so there is no
   # `arch` stanza and no per-architecture checksum. Fetched through the
